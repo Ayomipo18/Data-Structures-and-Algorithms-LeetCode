@@ -26,6 +26,7 @@ Collection of my solutions to LeetCode questions in C#, Python and Javascript - 
 | [1109-corporate-flight-bookings](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/1109-corporate-flight-bookings/) | Medium |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/1886-determine-whether-matrix-can-be-obtained-by-rotation/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/Java/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/3731-find-missing-elements/) | Easy |
 ## Two Pointers
@@ -99,6 +100,7 @@ Collection of my solutions to LeetCode questions in C#, Python and Javascript - 
 | [0347-top-k-frequent-elements](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/Java/Medium/0347-top-k-frequent-elements/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/Java/Easy/0387-first-unique-character-in-a-string/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/Java/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/3731-find-missing-elements/) | Easy |
 ## Binary Search
@@ -129,6 +131,7 @@ Collection of my solutions to LeetCode questions in C#, Python and Javascript - 
 | [0091-decode-ways](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/Java/Medium/0091-decode-ways/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/Java/Easy/0387-first-unique-character-in-a-string/) | Easy |
 | [0844-backspace-string-compare](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/Java/Easy/0844-backspace-string-compare/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/Java/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -162,6 +165,7 @@ Collection of my solutions to LeetCode questions in C#, Python and Javascript - 
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/Java/Medium/0347-top-k-frequent-elements/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/Java/Easy/0387-first-unique-character-in-a-string/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Ayomipo18/Data-Structures-and-Algorithms-LeetCode/tree/main/Java/Easy/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
